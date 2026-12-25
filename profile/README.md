@@ -1,4 +1,4 @@
-<a href="https://archive01.cl"><img src="./banner.jpg" alt="Archive 01. Black-and-white photograph of a runner coming down wide concrete stairs, with the studio's hand-drawn camera logo in the corner" width="100%"></a>
+<a href="https://archive01.cl"><img src="./banner-logo.jpg" alt="Archive 01. Black-and-white photograph of a runner coming down wide concrete stairs, with the studio's hand-drawn camera logo in the corner" width="100%"></a>
 
 <br><br>
 
