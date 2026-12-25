@@ -1,4 +1,4 @@
-<a href="https://archive01.cl"><img src="./banner.png" alt="Archive 01 — Independent studio. Software, design, photography. Archive in motion." width="100%"></a>
+<a href="https://archive01.cl"><img src="./banner.jpg" alt="Black-and-white photograph of a runner coming down wide concrete stairs" width="100%"></a>
 
 **Archive 01 is an independent studio for software, design and photography.**
 We make work that is meant to be kept: built by hand, stripped of noise and shipped ready for real use.
