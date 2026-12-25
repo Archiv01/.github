@@ -9,6 +9,6 @@ We make work that is meant to be kept: built by hand, stripped of noise and ship
 | `02` **DESIGN** | Identity, interfaces and systems, drawn with care and restraint. |
 | `03` **FRAME** | Black-and-white photography and film, made to be kept. |
 
-**Start a project** → [hello@archive01.cl](mailto:hello@archive01.cl) · [archive01.cl](https://archive01.cl)
+**Start a project** → [hello@archive01.cl](mailto:hello@archive01.cl) · [archive01.cl](https://archive01.cl) · [X](https://x.com/Archive01Studio)
 
 <sub>EST. 2026 — ARCHIVE IN MOTION.</sub>
